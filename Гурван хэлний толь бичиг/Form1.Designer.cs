@@ -23,6 +23,7 @@
             txtSearch = new TextBox();
             lblSearch = new Label();
             panelBottom = new Panel();
+            btnAbout = new Button();
             btnSave = new Button();
             btnClear = new Button();
             btnDelete = new Button();
@@ -106,6 +107,7 @@
             // 
             // panelBottom
             // 
+            panelBottom.Controls.Add(btnAbout);
             panelBottom.Controls.Add(btnSave);
             panelBottom.Controls.Add(btnClear);
             panelBottom.Controls.Add(btnDelete);
@@ -123,6 +125,18 @@
             panelBottom.Name = "panelBottom";
             panelBottom.Size = new Size(1010, 140);
             panelBottom.TabIndex = 1;
+            // 
+            // btnAbout
+            // 
+            btnAbout.Font = new Font("Segoe UI", 9.5F);
+            btnAbout.Location = new Point(827, 73);
+            btnAbout.Margin = new Padding(3, 4, 3, 4);
+            btnAbout.Name = "btnAbout";
+            btnAbout.Size = new Size(120, 47);
+            btnAbout.TabIndex = 11;
+            btnAbout.Text = "Тухай";
+            btnAbout.UseVisualStyleBackColor = true;
+            btnAbout.Click += btnAbout_Click;
             // 
             // btnSave
             // 
@@ -325,6 +339,7 @@
         private System.Windows.Forms.TextBox txtSearch;
         private System.Windows.Forms.Label lblSearch;
         private System.Windows.Forms.Panel panelBottom;
+        private System.Windows.Forms.Button btnAbout;
         private System.Windows.Forms.Button btnSave;
         private System.Windows.Forms.Button btnClear;
         private System.Windows.Forms.Button btnDelete;

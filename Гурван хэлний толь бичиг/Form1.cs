@@ -34,8 +34,41 @@ namespace Гурван_хэлний_толь_бичиг
             txtSearch.Text = "Хайх үг...";
             txtSearch.ForeColor = System.Drawing.Color.Gray;
 
+            // Хэрэв Designer дээр btnAbout товч үүсгээгүй бол доорх мөрийг идэвхжүүлнэ
+            // CreateAboutButton();
+
             LoadData();
             LoadSaved();
+        }
+
+        private void CreateAboutButton()
+        {
+            Button btnAbout = new Button();
+            btnAbout.Name = "btnAbout";
+            btnAbout.Text = "Тухай";
+            btnAbout.Size = new System.Drawing.Size(90, 30);
+            btnAbout.Location = new System.Drawing.Point(12, 12);
+            btnAbout.Click += btnAbout_Click;
+            this.Controls.Add(btnAbout);
+            btnAbout.BringToFront();
+        }
+
+        private void btnAbout_Click(object sender, EventArgs e)
+        {
+            string aboutText =
+                "Толь бичиг\n" +
+                "Хувилбар: 1.0.0.0\n\n" +
+                "Англи – Орос – Монгол толь бичиг.\n\n" +
+                "Оюутны код: M.SW24D060\n" +
+                "Оюутан: M.Jagsalagn" +
+                "Copyright © 2026";
+
+            MessageBox.Show(
+                aboutText,
+                "Програмын тухай",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information
+            );
         }
 
         private void Execute(string connStr, string sql, params (string, object)[] ps)
